@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects - My Portfolio</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>My Portfolio</h1>
+    <nav>
+      <a href="/">Home</a> |
+      <a href="/about">About</a> |
+      <a href="/projects">Projects</a> |
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>My Projects</h2>
+
+    <div class="project">
+      <h3>Personal Portfolio Website</h3>
+      <p>My personal portofolio website built with Flask and Python.</p>
+      <a href="https://github.com/Adolphus2006/website" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Calculator</h3>
+      <p>a web Calculator built with python that performs basic arithmetic operation.</p>
+      <p>Addition, Subtraction, Multiplication, and Division.</p>
+      <img src="{{ url_for('static', filename='calculator.png') }}" alt="Calculator Screenshot">
+    </div>
+
+    <div class="project">
+      <h3>Currency Conversion</h3>
+      <p>This Python program converts any amount from one currency to another.</p>
+      <p>It allows users to input the amount and select the currencies to convert to.</p>
+      <img src="{{ url_for('static', filename='currencyconversion.png') }}" alt="currencyconversion Screenshot">
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio</p>
+  </footer>
+</body>
+</html>
